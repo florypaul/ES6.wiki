@@ -80,8 +80,23 @@ here cake is an array and flavour and size are properties
 	`var newarr = array.map(function(arr){`
 	`return arr[property];`
 `})`
-
 `return newarr`
 `}`
+ 
+
+
+`// pluck function for more args`
+`function pluck(array, ...args){ `
+   `var newarr = array.map(function(arr){ `
+     `var newpop=  args.map(function(arg){`
+      `return arr[arg]   `
+    `})`
+    `return newpop;`
+`})`
+`return newarr }`
+`var cakes = [ { flavour: 'lemon' , size: 'small', occ: 'bday' },`
+             `{ flavour: 'orange', size: 'medium', occ: 'wed' }, `
+             `{ flavour: 'strawberry', size: 'large', occ: 'party' }];`
+`pluck(cakes, 'flavour', 'size', 'occ');`
 
 
