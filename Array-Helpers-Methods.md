@@ -12,8 +12,8 @@
 6. some
 7. reduce
 
-### forEach
-In for each we pass an anonymous function. This function gets called for every element in an array. The forEach() method is not executed for empty elements.
+## forEach
+In forEach() - we pass an anonymous function. This function gets called one time for every element in an array. The forEach() method is not executed for empty elements.
 
 this anonymous function inside forEach is called **iterator function**
 
@@ -25,6 +25,24 @@ this anonymous function inside forEach is called **iterator function**
 
 `colors.forEach((color)=>console.log(color))`
 
+`var nums = [1,2,3,4,5]`
+`var sum = 0;`
+`nums.forEach(function(num){ console.log(sum +=num); })`
 
-
+### When to use forEach in a real application?
+* Whenever we want to call a method multiple times - passing in different argument each time then consider using forEach() helper/ 
+example:
+1. deleting few emails from our email list in spam folder. Delete all selected emails 
+emails.forEach((email)=>deleteEmail(email))
+2. calculating area 
+`var images = [`
+  `{ height: 10, width: 30 },`
+  `{ height: 20, width: 90 },`
+  `{ height: 54, width: 32 }`
+`];`
+`var areas = [];   `
+  `images.forEach(function(image){`
+    `areas.push(image.height * image.width)  `
+  `})`
+`console.log(areas);`
 
