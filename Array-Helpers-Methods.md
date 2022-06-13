@@ -47,4 +47,17 @@ emails.forEach((email)=>deleteEmail(email))
 `console.log(areas);`
 
 ## map() 
+For each element in an array we run an iterator function and we stuff the result in a brand new array. Return in a map is very critical, if we don't return then map will assume undefined value.  Map is used whenever we want to modify data in list of records
+
+### When to use map() in a real application?
+* map is used for rendering lists of data
+
+`var cars = [`
+  `{model:'Honda', price:"expensive"},`
+  `{model: 'Toyota', price: "so-so"}`
+  `]`
+`var prices = cars.map(function(car){`
+ `return car.price;  `
+`})`
+`prices; //output ["expensive","so-so"]`
 
