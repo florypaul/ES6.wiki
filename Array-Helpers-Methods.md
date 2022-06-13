@@ -71,7 +71,7 @@ here cake is an array and flavour and size are properties
 `pluck(cakes, 'size');//output will be `
 `["small","medium","large"]`
 
-`pluck(cake, 'flavour');//`
+`pluck(cakes, 'flavour');//`
 `["lemon","orange","strawberry"]`
 
 `// pluck function`
