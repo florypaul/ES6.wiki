@@ -61,3 +61,27 @@ For each element in an array we run an iterator function and we stuff the result
 `})`
 `prices; //output ["expensive","so-so"]`
 
+------------------------------------
+
+Implement a 'pluck' function. Pluck should accept an array and a string representing a property name and return an array containing that property from each object. 
+here cake is an array and flavour and size are properties
+
+`var cakes = [ { flavour: 'lemon' , size: 'small' }, { flavour: 'orange', size: 'medium' }, { flavour: 'strawberry', size: 'large' }];`
+
+`pluck(cakes, 'size');//output will be `
+`["small","medium","large"]`
+
+`pluck(cake, 'flavour');//`
+`["lemon","orange","strawberry"]`
+
+`// pluck function`
+
+`function pluck(array, property){`
+	`var newarr = array.map(function(arr){`
+	`return arr[property];`
+`})`
+
+`return newarr`
+`}`
+
+
