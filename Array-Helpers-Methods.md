@@ -13,7 +13,7 @@
 7. reduce
 
 ## forEach()
-In forEach() - we pass an anonymous function. This function gets called one time for every element in an array. The forEach() method is not executed for empty elements.
+In forEach() - we pass an anonymous function. This function gets called one time for every element in an array. The forEach() method is not executed if the collection is empty, example `var colors = [];` will not execute the forEach method
 
 this anonymous function inside forEach is called **iterator function**
 
