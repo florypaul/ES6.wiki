@@ -12,7 +12,7 @@
 6. some
 7. reduce
 
-## forEach
+## forEach()
 In forEach() - we pass an anonymous function. This function gets called one time for every element in an array. The forEach() method is not executed for empty elements.
 
 this anonymous function inside forEach is called **iterator function**
@@ -45,4 +45,6 @@ emails.forEach((email)=>deleteEmail(email))
     `areas.push(image.height * image.width)  `
   `})`
 `console.log(areas);`
+
+## map() 
 
