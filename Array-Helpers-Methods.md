@@ -101,14 +101,14 @@ here cake is an array and flavour and size are properties
 
 ## filter()
 we pass the elements in the iterator function and if we get a truthy condition then that element is added to the new resulted array, if the match is false then the element is not added in resulted array
-
+* filter returns all the elements that matches / all true
 * always return the value
 
 var product =[
-{name: "orange", type: "fruit"}
-{name: "cucumber", type: "vegetable"}
-{name: "banana", type: "fruit"}
-{name: "carrots", type: "vegetable"}
+{name: "orange", type: "fruit"},
+{name: "cucumber", type: "vegetable"},
+{name: "banana", type: "fruit"},
+{name: "carrots", type: "vegetable"},
 ]
 
 products.filter(function(product){
@@ -121,4 +121,33 @@ products.filter(function(product){
 always use a new array and push the values in it.
 * for calculating in-stock veg (when price is greater than 0 and type is veg)
 
-##
+## find()
+Find helpers purpose is to search through an array and look for a particular element in the array, as soon as the record is found  with the given criteria then find will return that element. Use just for finding a **single element**
+
+with find we walk through every element in an array through a iterator function, function will return true or false. As soon as the match is found it function returns true and stops finding. 
+
+Example - we are finding name with John 
+`var users = [`
+ `{name: 'Alex'},`
+`{ name: 'John'},`
+`{name: 'Bill'}`
+`]`
+
+`users.find(function(user){`
+	`return user.name === "John"`
+`})`
+`// output - `
+`{"name":"John"}`
+
+* find can be used only to locate a unique element, like unique id, name etc. because if it finds the first match the search stops. 
+example - In below example we are finding age=20. but if list has many people with age 20, find will return only the first match. 
+var users = [ {name: 'Jill', age: '10'}, { name:'Bill', age: '20'}, {name:'John', age: '20'} ]
+users.find(function(user){ return user.age === "20" }) 
+//output - returns first match - {"name":"Bill","age":"20"}
+
+### When to use find() in a real application?
+ * Find 1 single element 
+* products list - find 1 unique product item details from the list
+example: We are displaying list of products on page, just name, image and more links and on click of more link we want to display complete details of that single product
+
+so we find() the product id from the list and display details of that product
