@@ -121,4 +121,4 @@ products.filter(function(product){
 always use a new array and push the values in it.
 * for calculating in-stock veg (when price is greater than 0 and type is veg)
 
-
+##
