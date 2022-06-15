@@ -99,4 +99,26 @@ here cake is an array and flavour and size are properties
              `{ flavour: 'strawberry', size: 'large', occ: 'party' }];`
 `pluck(cakes, 'flavour', 'size', 'occ');`
 
+## filter()
+we pass the elements in the iterator function and if we get a truthy condition then that element is added to the new resulted array, if the match is false then the element is not added in resulted array
+
+* always return the value
+
+var product =[
+{name: "orange", type: "fruit"}
+{name: "cucumber", type: "vegetable"}
+{name: "banana", type: "fruit"}
+{name: "carrots", type: "vegetable"}
+]
+
+products.filter(function(product){
+  return product.type === 'fruit';
+})
+
+### When to use filter() in a real application?
+* Filter based on a particular property example- in a product list, filter all products that are of type-fruit
+* Remove/delete products that are not fruits - delete data
+always use a new array and push the values in it.
+* for calculating in-stock veg (when price is greater than 0 and type is veg)
+
 
