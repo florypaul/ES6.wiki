@@ -25,6 +25,7 @@ say there is an object with name and we want to call a function inside the objec
 fat arrows solves the problem of this keyword, because this in arrow function will always point the parent from where it is called. 
 
 fat arrows makes use of lexical-this pointing to the context where it is placed. 
+
 ** Fat arrow function is not always a solution - see below example works only with normal function
 const profile = {
     name: 'Alex',
