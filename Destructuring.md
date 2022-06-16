@@ -35,6 +35,21 @@ typeof name4 // output undefined
 * we can also use rest while destructuring an array
 [name, ...rest] = companies;
 
+* Array destructing - we can use in for displaying a graph where the values of x and y coordinates is sent in an array
+const points = [
+[4,5],
+[1,10],
+[0,40]
+]
+convert the above to an object with x and y properties
+points.map(([x , y])=>{
+  return {x : x, y: y}
+})
+// output - [{"x":4,"y":5},{"x":1,"y":10},{"x":0,"y":40}]
+
+![image](https://user-images.githubusercontent.com/101526610/174190371-9585eed9-61d2-4001-82a7-a48a9b3f3c85.png)
+
+
 ### Mixing array and object destructuring
 const companies = [
  {name: 'Google', location: 'Mountain View'},
