@@ -1,0 +1,12 @@
+### when to use template string
+- Joining a string with a dynamic variable value
+- we use backticks instead on quotes and pass the dynamic values with $ and curly braces
+
+let firstName = "John";
+let lastName = "Doe";
+
+let text = `Welcome ${firstName}, ${lastName}!`;
+
+in the past we used var text= "Welcome" + firstName + lastName;
+
+
