@@ -151,3 +151,64 @@ users.find(function(user){ return user.age === "20" })
 example: We are displaying list of products on page, just name, image and more links and on click of more link we want to display complete details of that single product
 
 so we find() the product id from the list and display details of that product
+
+## every()
+- returns boolean value
+- All the elements in the array object is passed through an iterator function and based on the condition true or false is returned. 
+every individual element returns either true or false and a combined true or false is returned
+- example: var computer =[{ name:'hp', ram:'24'}, {name:'mac', ram:'4'}, {name:'len0va', ram:'32'}] 
+if we are checking for all computers with ram > 16 
+first element is true
+2nd element is false
+3rd element is true
+
+then every() will combine all 3 returned val and give a final return condition
+**true && false && true = false//final ans**
+
+## some()
+- returns boolean value
+- some would return true if any one element matches the condition
+- In the above example, some will combine all 3 val with OR operator 
+**true || false || true = true//final ans**
+
+### When to use every() and some ()in a real application?
+1. For validating form fields. example In a login form - we want to check if the input boxes are not empty, if empty then display error messages
+
+function validate(){
+return this.length > 0;
+}
+
+var fields = [username, password, birthdate];
+
+var isFormValid = fields.every(function(field){
+  return field.validate();
+})
+
+if(isFormValid ){
+// display error messages
+}
+
+## reduce()
+The reduce() method reduces all the elements in an array into a single output value. The output value can be a number, object, or string. reduce() method has two arguments. The first one is a callback function and the second one is the initial value.
+- in the iterator function we pass 2 variables 1, for the initial value 2, for the individual elements of array
+In the below example we are assigning sum initial val = 0;
+
+example = Finding sum of all the numbers in an array
+var numbers = [10, 20, 30];
+numbers.reduce(function(sum, number){
+  return sum+number;
+}, 0)//initial val
+
+The reduce() method executes a reducer function for array element.
+The reduce() method returns a single value: the function's accumulated result.
+The reduce() method does not execute the function for empty array elements.
+The reduce() method does not change the original array.
+
+### When to use reduce() in a real application?
+1. sum array of numbers
+2. subtract array of numbers
+3. grouping objects by properties, In an array of objects having subject and marks - we can use reduce to check how many subjects passed and how many failed. the link below has the example of code
+https://javascript.plainenglish.io/5-use-cases-for-reduce-in-javascript-61ed243b8fef
+4. remove duplicates in an array - https://code.tutsplus.com/articles/5-real-life-uses-for-the-javascript-reduce-method--cms-39096
+5. getting max and min value from an array
+6. flattening a list of arrays see example - https://code.tutsplus.com/articles/5-real-life-uses-for-the-javascript-reduce-method--cms-39096
