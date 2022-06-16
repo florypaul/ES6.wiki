@@ -12,3 +12,31 @@ we can write as
 inventoryValue(){
  return this.inventory
 }
+
+example - old
+const color = 'red';
+
+const Car = {
+  color: color,
+  drive: function() {
+    return 'Vroom!';
+  },
+  getColor: function() {
+    return this.color;
+  }
+};
+
+
+changing to new
+const color = 'red';
+
+const Car = {
+  color,
+  drive(){
+    return 'Vroom!';
+  },
+  getColor() {
+    return this.color;
+  }
+};
+
