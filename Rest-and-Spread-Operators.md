@@ -4,7 +4,8 @@ To accept infinite number of arguments.
 function add(...numbers){}
 add(1,2,3,4,5,6)
 
-### When to use Rest
+When to use Rest
+
 - when getting arguments count to a function is unknown
 function product(...numbers) {  
   return numbers.reduce(function(acc, number) {
@@ -19,7 +20,7 @@ product(1,2,3)
 setUser([...users, {name: name, id: id }]);
 * use instead of concat method
 
-We can mix Rest and Spread together.
+### We can mix Rest and Spread together.
 function unshift(array, ...rest) {
   return [...rest, ...array];
 }
