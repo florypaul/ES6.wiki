@@ -22,7 +22,7 @@ and pass it reference of type in expense  object
 * the name of the variable whilst destructing **should match** the property name in the object 
 * we can destructure an object and also an array
 
-Array destructuring - order is important
+Array destructuring - order is important, in object order is not important
 const companies = ['Google', 'Facebook', 'Uber'];
 
 const [name, name2, name3, name4] = companies;
