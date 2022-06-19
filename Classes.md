@@ -60,3 +60,6 @@ A constructor is a special function that creates and initializes an object insta
 
 ### When to use classes
 Use when you want to create reusable components
+
+Examples:                                                                           
+
