@@ -61,5 +61,27 @@ A constructor is a special function that creates and initializes an object insta
 ### When to use classes
 Use when you want to create reusable components
 
-Examples:                                                                           
+Examples:    Create Monster class, Initialize health to 100 and receive name as an object  
 
+Create a subclass of Monster called Snake, snake should have a bite method and the only argument to this method is another instance of Snake, instance of Snake that is passed in should have their health deducated by 10                                                                      
+
+`class Monster {`
+  `constructor(options){`
+      `this.health= 100;`
+      `this.name = options.name`
+  `}`
+`}`
+`const monster =  new Monster({name: "Jane"}`
+`)`
+`monster;`
+
+`class Snake extends Monster(){`
+ `constructor(options){`
+  `super(options)`
+`}`
+  `bite(snake){`
+    `return snake.health -=10;`
+  `}`
+`}`
+
+`const snake2 = new Snake ({name: 'Frank'})`
