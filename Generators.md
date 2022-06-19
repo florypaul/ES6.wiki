@@ -24,7 +24,7 @@
 2. function *numbers(){ }
 * inside the generator function we use **yield** function
 * when we call the generator/execute our code we called it with .next() property which returns false first then second time when called returns true
-*
+* Array helpers like map() and forEach do not work in generators. We can only use for..of loop
 
 Example: Story of walking on the side walk then getting in the store with money to buy food, then walking back to the side walk  with groceries. 
 
@@ -101,3 +101,48 @@ Some refactoring
 
 ![image](https://user-images.githubusercontent.com/101526610/174503325-1558d30f-fde2-468f-8380-c6868f7de3a5.png)
 
+### When would we use generators                                                 
+Trees - parent node and children nodes and then that children nodes having their child or children's
+
+Reddit.com example - post having root comment and child comment etc
+comment section in reditt.com
+
+* Find all the users or authors from a given thread
+` 'Tree data structure'`
+`'------------------------'`
+`class Comment {`
+  `constructor(content, children) {`
+    `this.content = content;`
+    `this.children = children;`
+    
+  `}`
+`//syntax of Symbol.iterator in a class`
+  
+  `*[Symbol.iterator](){`
+    `yield this.content;`
+    `for (let child of this.children){`
+      `yield* child;`
+    `}`
+  `}`
+`}`
+
+`const children = [`
+    `new Comment('good comment',[]),`
+    `new Comment('bad comment',[]),`
+    `new Comment('mehs',[]),`
+  `];`
+
+`const tree = new Comment('Great post!', children);`
+
+
+`'--------------'`
+ `'----generator function to iterate through this tree---'`
+
+`const values = [];`
+`for(let value of tree){`
+  `values.push(value);`
+`}`
+`'------list of all the comments---------'`
+`values;`
+
+![image](https://user-images.githubusercontent.com/101526610/174503931-674dfc16-ee64-4dff-aeab-58b98cbcfcf0.png)
