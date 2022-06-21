@@ -51,6 +51,7 @@ fetch(url)
 
 * use axios instead of fetch
 * Axios - https://www.youtube.com/watch?v=NqdqnfzOQFE
+request config - [https://axios-http.com/docs/req_config]
 https://axios-http.com/docs/intro
 
 Original doc - https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
