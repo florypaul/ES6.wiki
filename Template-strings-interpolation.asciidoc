@@ -5,7 +5,7 @@
 let firstName = "John";
 let lastName = "Doe";
 
-let text = `Welcome ${firstName}, ${lastName}!`;
+let text = ` Welcome ${firstName}, ${lastName}! `;
 
 in the past we used var text= "Welcome" + firstName + lastName;
 
