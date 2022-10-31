@@ -188,6 +188,12 @@ if(isFormValid ){
 // display error messages
 }
 
+2) To get names with age > 5
+const ages = [1, 2, 10, 1];
+const higherThanFive = ages.some(age => age > 5);
+console.log(higherThanFive);
+//Returns ---> true
+
 ## reduce()
 The reduce() method reduces all the elements in an array into a single output value. The output value can be a number, object, or string. reduce() method has two arguments. The first one is a callback function and the second one is the initial value.
 - in the iterator function we pass 2 variables 1, for the initial value 2, for the individual elements of array
