@@ -218,3 +218,4 @@ https://javascript.plainenglish.io/5-use-cases-for-reduce-in-javascript-61ed243b
 4. remove duplicates in an array - https://code.tutsplus.com/articles/5-real-life-uses-for-the-javascript-reduce-method--cms-39096
 5. getting max and min value from an array
 6. flattening a list of arrays see example - https://code.tutsplus.com/articles/5-real-life-uses-for-the-javascript-reduce-method--cms-39096
+
